@@ -15,4 +15,3 @@
 | T9 | Bozuk JSON ile POST | 400 | | |
 | T10 | GET / | 200; API adı ve endpoint listesi | | |
 
-Pytest çıktı özeti: (buraya yapıştır)

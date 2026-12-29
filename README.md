@@ -39,4 +39,4 @@ curl -X POST http://127.0.0.1:5000/api/oyuncular -H "Content-Type: application/j
 ```
 
 ## GitHub
-<GITHUB_REPO_LINKINI_BURAYA_YAZ>
+<https://github.com/ArdaAkyuz667/python-veritabani>
